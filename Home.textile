@@ -1,6 +1,6 @@
 Welcome to the aasm wiki!
 
-.h3 Rails Installation Gotcha
+h3. Rails Installation Gotcha
 
 If you want to declare as a gem dependency use the following:
 <pre><code>config.gem "rubyist-aasm", :source => "http://gems.github.com", :lib => 'aasm'</code></pre>
