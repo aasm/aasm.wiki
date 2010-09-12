@@ -2,6 +2,8 @@ Welcome to the aasm wiki!
 
 h3. Rails Installation Gotcha
 
+EDIT: Please use the aasm gem on gemcutter, which is the official release since the github -> gemcutter switchover. This gotcha is not an issue with the "official release":http://gemcutter.org/gems/aasm
+
 If you want to declare as a gem dependency use the following:
 <pre><code>config.gem "rubyist-aasm", :source => "http://gems.github.com", :lib => 'aasm'</code></pre>
 
