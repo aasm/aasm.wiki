@@ -1,13 +1,1 @@
-Welcome to the aasm wiki!
-
-h3. Rails Installation Gotcha
-
-EDIT: Please use the aasm gem on gemcutter, which is the official release since the github -> gemcutter switchover. This gotcha is not an issue with the "official release":http://gemcutter.org/gems/aasm
-
-If you want to declare as a gem dependency use the following:
-<pre><code>config.gem "rubyist-aasm", :source => "http://gems.github.com", :lib => 'aasm'</code></pre>
-
-If you leave off the :lib => 'aasm' it won't be able to include the gem properly.
-
-Also, the default state column is called 'aasm_state', not just 'state'.  You can define the database table column that the state machine uses by including:
-<pre><code>aasm_column :state</code></pre>
+Welcome to the AASM wiki!
