@@ -1,1 +1,3 @@
 Welcome to the AASM wiki!
+
+* [[I18n support]]
