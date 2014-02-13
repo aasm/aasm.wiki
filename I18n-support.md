@@ -13,7 +13,7 @@ en:
   activerecord:
     attributes:
       job:
-        aasm_state:
+        state:
           cleaning: Cleaning Up
           running: Working
           sleeping: Asleep
@@ -32,8 +32,8 @@ en:
   activerecord:
     attributes:
       job:
-        aasm_state: State
-        aasm_state/cleaning: Cleaning Up
-        aasm_state/running: Working
-        aasm_state/sleeping: Asleep
+        state: State
+        state/cleaning: Cleaning Up
+        state/running: Working
+        state/sleeping: Asleep
 ```
