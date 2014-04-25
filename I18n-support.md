@@ -3,7 +3,7 @@ AASM supports i18n !
 To use the translated version of a state, call this:
 
 ``` ruby
-job.aasm_human_state
+job.aasm.human_state
 ```
 
 To provide a translation you can use the following format:
