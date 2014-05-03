@@ -2,13 +2,13 @@ AASM supports i18n !
 
 To use the translated version of a state, call this:
 
-``` ruby
+```ruby
 job.aasm.human_state
 ```
 
 To provide a translation you can use the following format:
 
-``` yaml
+```yaml
 en:
   activerecord:
     attributes:
@@ -21,7 +21,7 @@ en:
 
 But beware that **it can conflict** if you're using the following code:
 
-``` ruby
+```ruby
 Job.human_attribute_name(:aasm_state)
 ```
 
