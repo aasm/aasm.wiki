@@ -1,4 +1,4 @@
-Here is an example ActiveRecord class that defines guard methods that take arguments:
+Here is an example ActiveRecord class that defines guard methods that require arguments:
 
 ```RUBY
 class Foo < ApplicationRecord
