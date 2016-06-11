@@ -1,3 +1,4 @@
 Welcome to the AASM wiki!
 
 * [[I18n support]]
+* [[State transitions with guard clauses that require arguments]]
