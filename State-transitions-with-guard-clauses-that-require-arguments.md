@@ -36,4 +36,7 @@ foo.send_for_approval!(approver)
 
 member = User.new(member: true)
 foo.approve!(member)
+
+# show permitted states with guard parameter
+foo.aasm.states({:permitted => true}, member).map(&:name)
 ```
