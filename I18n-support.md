@@ -37,3 +37,20 @@ en:
         aasm_state/running: Working
         aasm_state/sleeping: Asleep
 ```
+
+aasm_state is the defualt column name for state (https://github.com/aasm/aasm#sequel).
+ 
+If you have changed this one with a custom column name (https://github.com/aasm/aasm#activerecord-enums) you have to change the locale keys accordingly. 
+
+For example, if you have named aasm column "status" you have to use the following format:
+
+``` yaml
+en:
+  activerecord:
+    attributes:
+      job:
+        status: State
+        status/cleaning: Cleaning Up
+        status/running: Working
+        status/sleeping: Asleep
+```
