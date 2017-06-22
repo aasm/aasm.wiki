@@ -9,11 +9,11 @@ class Foo < ApplicationRecord
     state :pending_approval, :approved
 
     event :send_for_approval do
-      transitions from: :inactive, to: :pending_approval, guard: :approver?
+      transitions from: :inactive, to: :pending_approval, :guard => :approver?
     end
 
     event :approve do
-      transitions from: :pending_approval, to: :approved, guard: :member?
+      transitions from: :pending_approval, to: :approved, :guard => :member?
     end
   end
 
