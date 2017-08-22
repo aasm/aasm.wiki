@@ -38,7 +38,7 @@ en:
         aasm_state/sleeping: Asleep
 ```
 
-aasm_state is the defualt column name for state (https://github.com/aasm/aasm#sequel).
+aasm_state is the default column name for state (https://github.com/aasm/aasm#sequel).
  
 If you have changed this one with a custom column name (https://github.com/aasm/aasm#activerecord-enums) you have to change the locale keys accordingly. 
 
