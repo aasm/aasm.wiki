@@ -1,4 +1,5 @@
 Welcome to the AASM wiki!
 
 * [[I18n support]]
+* [[Passing-arguments-to-callbacks]]
 * [[State transitions with guard clauses that require arguments]]
